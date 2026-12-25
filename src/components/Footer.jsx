@@ -143,6 +143,9 @@ const Footer = () => {
              <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 tracking-wide">
                © 2025. All Rights Reserved.
              </p>
+             <a href="/business/" className="inline-block mt-2 text-xs text-gray-500 dark:text-gray-400 underline underline-offset-4 hover:text-primary transition-colors">
+               Trade with Samie, my online education business
+             </a>
           </div>
 
           {/* RIGHT SIDE: Tech Stack Attribution */}
